@@ -15,7 +15,7 @@ const Header = () => {
           Explore home that fit your dreams
         </h2>
         <div className='space-x-6 mt-16'>
-            <a href="#Projects" className='border border-white px-8 py-3 rounded'>Projects</a>
+            <a href="#Project" className='border border-white px-8 py-3 rounded'>Projects</a>
             <a href="#Contact" className='bg-green-500 border border-white px-8 py-3 rounded'>Contact us</a>
         </div>
       </motion.div>
